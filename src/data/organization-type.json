@@ -1,0 +1,11 @@
+[
+  { "title": "Bar / Restaurant", "count": 9 },
+  { "title": "Embassy", "count": 3 },
+  { "title": "Government", "count": 4 },
+  { "title": "Individual Person", "count": 1 },
+  { "title": "International Org.", "count": 62 },
+  { "title": "NGO", "count": 68 },
+  { "title": "Private Organization", "count": 290 },
+  { "title": "Real Estate Agent", "count": 3 },
+  { "title": "School / University", "count": 26 }
+]

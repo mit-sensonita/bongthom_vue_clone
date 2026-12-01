@@ -1,0 +1,9 @@
+[
+  { "text": "Contact us", "href": "#" },
+  { "text": "Post Your CV", "href": "#" },
+  { "text": "Add New Job", "href": "#" },
+  { "text": "Add New Classified", "href": "#" },
+  { "text": "List of Companies", "href": "#", "newText": "New" },
+  { "text": "Live Music & DJ Gig Guide", "href": "#", "target": "_blank" }
+
+]
