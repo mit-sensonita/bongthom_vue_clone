@@ -1,38 +1,46 @@
-# test
+# Bongthom Job Site Clone (Vue 3)
 
-This template should help get you started developing with Vue 3 in Vite.
+A clone of the homepage of [Bongthom.com](https://www.bongthom.com), a Cambodian job board, rebuilt with Vue 3 and Vite. I made it to practise splitting a real website into reusable components and rendering content from data.
 
-## Recommended IDE Setup
+## Tech stack
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vue 3 (Composition API, `<script setup>`)
+- Vite
+- JavaScript, HTML, CSS
 
-## Recommended Browser Setup
+## What it does
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Rebuilds the Bongthom homepage layout: header, two navigation bars, left sidebar, main content and footer
+- Splits the page into **14 reusable Vue components**
+- Renders **100+ items** (46 job posts, 38 classified ads, RSS feeds, quick links and more) from **8 JSON data files** with `v-for`, so the content is kept separate from the UI
 
-## Customize configuration
+## Project structure
 
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
+```
+src/
+  App.vue          Page layout
+  components/      Header, Bar1, Bar2, Left, Right, Job-List, Classified-List,
+                   QuickLink, Rss-Files, Organization-Type, Specail-Schedule,
+                   Other-Services, Other-Announcements, Footer
+  data/            JSON files for jobs, classifieds, links and announcements
+  assets/          CSS and images
 ```
 
-### Compile and Hot-Reload for Development
+## Getting started
 
-```sh
+```bash
+git clone https://github.com/mit-sensonita/bongthom_vue_clone.git
+cd bongthom_vue_clone
+npm install
 npm run dev
 ```
 
-### Compile and Minify for Production
+Open the local address that Vite shows, usually http://localhost:5173
 
-```sh
-npm run build
-```
+## Note
+
+This is a learning project. It is not connected to Bongthom, and all job data is sample data stored in JSON files.
+
+## Author
+
+**Mit Sensonita** · [github.com/mit-sensonita](https://github.com/mit-sensonita)
